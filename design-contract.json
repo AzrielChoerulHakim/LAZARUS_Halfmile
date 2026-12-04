@@ -2,320 +2,294 @@
   "schemaVersion": 1,
   "project": {
     "name": "HALFMILE",
-    "audience": "Prospective Lazarus clients exploring a fictional courier website",
-    "primaryTask": "Understand the example service and experience the quality of an interactive website",
-    "thesis": "A dispatch poster becomes a traceable sample courier journey because direct movement is the service being demonstrated."
+    "audience": "Prospective Lazarus clients",
+    "primaryTask": "Explore a personal photography portfolio example",
+    "thesis": "An urban editorial masthead opens onto a curated photographic sequence, connecting a personal practice to a body of visual work."
   },
   "facts": [
     {
       "id": "F1",
-      "claim": "Halfmile is a fictional same-day bicycle courier concept, intended as a showcase for prospective Lazarus customers.",
-      "source": "User brief, 4 Dec 2026; supplied halfmile-landing.html, title and demo disclosure",
+      "claim": "User requests a portfolio demonstration rather than a marketplace, with sourced photos.",
+      "source": "User correction, 4 December 2026",
       "status": "verified"
     },
     {
       "id": "F2",
-      "claim": "The supplied concept describes direct door-to-door courier delivery, not a depot network.",
-      "source": "halfmile-landing.html, hero, how-it-works and FAQ",
+      "claim": "Halfmile previous identity uses red, paper, black and condensed typography.",
+      "source": "Previous main index.html at c5bb861",
       "status": "verified"
     },
     {
       "id": "F3",
-      "claim": "The supplied concept contains a fictional 48-minute run with sample stages and sample USD prices $12 / $22 / quote.",
-      "source": "halfmile-landing.html, MINUTE_MARKS and rates",
-      "status": "verified"
-    },
-    {
-      "id": "F4",
-      "claim": "No real customer reviews, operational tracking, business registration or live dispatch service were supplied.",
-      "source": "User brief and supplied HTML; explicit simulated-run and no-backend language",
+      "claim": "Four stock photographs have individual Pexels source pages; the people are not the fictional owner.",
+      "source": "ASSET_CREDITS.md",
       "status": "verified"
     }
   ],
   "concepts": [
     {
       "id": "A",
-      "name": "Dispatch poster / journey",
+      "name": "Street editorial",
       "contentOrder": [
-        "Service promise",
-        "Sample route with milestones",
-        "Rates",
-        "Interactive dispatch",
-        "FAQ"
+        "Profile",
+        "Visual statement",
+        "Selected studies",
+        "About",
+        "Credits"
       ],
-      "readingGrammar": "Condensed street-poster display, readable sans, monospaced time",
-      "media": "Original angular bicycle/city vector; schematic route",
-      "interaction": "One scroll-linked route and explicit milestone controls",
+      "readingGrammar": "Condensed masthead and readable captions",
+      "media": "Portrait plus large monochrome photographs",
+      "interaction": "Scroll-synced study index",
       "evidenceIds": [
         "F1",
         "F2",
-        "F3",
-        "F4"
+        "F3"
       ],
-      "tradeoff": "Longer editorial experience, but directly demonstrates the service"
+      "tradeoff": "Selected: balances profile and work."
     },
     {
       "id": "B",
-      "name": "Dispatch ticket first",
+      "name": "Contact sheet",
       "contentOrder": [
-        "Sample request",
-        "Fare",
-        "Status",
-        "Service details"
+        "Work grid",
+        "Profile",
+        "Credits"
       ],
-      "readingGrammar": "Compact form labels, prominent values, plain reading prose",
-      "media": "Ticket and stamps; no hero scene",
-      "interaction": "Complete the sample form first",
+      "readingGrammar": "Small image-led titles",
+      "media": "Contact sheet",
+      "interaction": "Filter by subject",
       "evidenceIds": [
         "F1",
         "F2",
-        "F3",
-        "F4"
+        "F3"
       ],
-      "tradeoff": "Utility is clear but reduces visual first impression"
+      "tradeoff": "Small images dilute visual impact."
     },
     {
       "id": "C",
-      "name": "Street atlas",
+      "name": "Photo essay",
       "contentOrder": [
-        "Route overview",
-        "Stops",
-        "Service bands",
-        "Dispatch"
+        "Opening image",
+        "Sequential images",
+        "About"
       ],
-      "readingGrammar": "Map hierarchy and map labels, restrained headings",
-      "media": "Large static street diagram",
-      "interaction": "Select individual route stops",
+      "readingGrammar": "Long-form captions",
+      "media": "Full-bleed sequence",
+      "interaction": "Linear scroll",
       "evidenceIds": [
         "F1",
         "F2",
-        "F3",
-        "F4"
+        "F3"
       ],
-      "tradeoff": "May resemble a real geolocation product despite fictional data"
+      "tradeoff": "Profile less immediately visible."
     },
     {
       "id": "D",
-      "name": "Courier field journal",
+      "name": "CV dossier",
       "contentOrder": [
-        "Pickup vignette",
-        "Crossing vignette",
-        "Handoff vignette",
-        "Service details"
+        "Profile",
+        "Skills",
+        "Experience",
+        "Work"
       ],
-      "readingGrammar": "Narrative paragraphs with modest typographic chapters",
-      "media": "Sequential original illustrations",
-      "interaction": "Linear reading only",
+      "readingGrammar": "Document typography",
+      "media": "Portrait and exhibits",
+      "interaction": "Anchors",
       "evidenceIds": [
         "F1",
         "F2",
-        "F3",
-        "F4"
+        "F3"
       ],
-      "tradeoff": "Story feels personal but hides pricing and booking too long"
+      "tradeoff": "No verified CV supplied."
     },
     {
       "id": "E",
-      "name": "Rate board",
+      "name": "Exhibition wall",
       "contentOrder": [
-        "Distance options",
-        "Comparison",
-        "Sample request",
-        "Process"
+        "Image gallery",
+        "Artist statement",
+        "Credits"
       ],
-      "readingGrammar": "Aligned prices, dense comparison rows, plain language",
-      "media": "Typographic tables, no atmospheric art",
-      "interaction": "Fare band comparison",
+      "readingGrammar": "Quiet labels and oversized art",
+      "media": "Large individual prints",
+      "interaction": "Horizontal viewing",
       "evidenceIds": [
         "F1",
         "F2",
-        "F3",
-        "F4"
+        "F3"
       ],
-      "tradeoff": "Practical but visually less useful for a studio showcase"
+      "tradeoff": "Potential mobile friction."
     },
     {
       "id": "F",
-      "name": "Four-frame comic",
+      "name": "Journal",
       "contentOrder": [
-        "Request frame",
-        "Pickup frame",
-        "Ride frame",
-        "Handoff frame",
-        "Rates"
+        "Profile",
+        "Entries",
+        "Archive"
       ],
-      "readingGrammar": "Caption-first speechless comic panels with short headings",
-      "media": "Four independent illustrations",
-      "interaction": "Sequential static panels",
+      "readingGrammar": "Editorial paragraphs",
+      "media": "Photos with article entries",
+      "interaction": "Read entries",
       "evidenceIds": [
         "F1",
         "F2",
-        "F3",
-        "F4"
+        "F3"
       ],
-      "tradeoff": "Higher illustration workload and risk of small text on phones"
+      "tradeoff": "No authentic journal entries supplied."
     },
     {
       "id": "G",
-      "name": "Service dossier",
+      "name": "Single-sheet portfolio",
       "contentOrder": [
-        "Concept disclosure",
-        "Service scope",
-        "Workflow",
-        "FAQ",
-        "Sample booking"
+        "Portrait",
+        "Work thumbnails",
+        "About"
       ],
-      "readingGrammar": "Document-like headings and longer measures",
-      "media": "Small diagrams and clean document margins",
-      "interaction": "Anchor navigation, native details",
+      "readingGrammar": "Compact hierarchy",
+      "media": "Small photos",
+      "interaction": "Static reading",
       "evidenceIds": [
         "F1",
         "F2",
-        "F3",
-        "F4"
+        "F3"
       ],
-      "tradeoff": "Credible but may read like an administrative document rather than a brand"
+      "tradeoff": "Less room to demonstrate meaningful interactions."
     }
   ],
   "selection": {
     "conceptId": "A",
-    "reason": "Combines the supplied courier identity and understandable process into a visually distinctive but usable showcase."
+    "reason": "Preserve Halfmile poster typography while making photographic work the central reading task."
   },
   "signature": {
-    "description": "A red route on a schematic city grid synchronizes the example milestones, time, and scroll.",
+    "description": "A stationary study index tracks the selected photographs as the reader scrolls.",
     "evidenceIds": [
-      "F2",
+      "F1",
       "F3"
     ],
-    "benefit": "Makes direct delivery tangible and shows that interaction communicates a process.",
-    "fallback": "Complete static chronology and full route without JS; button-driven stages on mobile or reduced motion."
+    "benefit": "Orient visitors in a visual collection without hiding images or trapping scrolling.",
+    "fallback": "Native anchor links and complete sequential gallery; unpinned on small screens."
   },
   "decisions": [
     {
-      "description": "Retain reference identity red/cream/black, but redraw the scene and change the page structure.",
+      "description": "Remove fares, dispatch, booking and all courier claims.",
       "evidenceIds": [
-        "F1",
-        "F2"
+        "F1"
       ],
-      "tradeoff": "Preserves Halfmile recognition without reusing a generic client template."
+      "tradeoff": "No ecommerce or fabricated professional history."
     },
     {
-      "description": "All time, fare and service claims are labeled fictional; no testimonials.",
+      "description": "Use licensed stock and prominent individual credit.",
       "evidenceIds": [
-        "F3",
-        "F4"
+        "F3"
       ],
-      "tradeoff": "The demo stays honest rather than manufacturing social proof."
+      "tradeoff": "Illustrative rather than authentic client work."
     }
   ],
   "avoid": [
-    "Decorative cards, false live metrics, scroll hijacking, unsupported reviews, gratuitous arrow glyphs"
+    "marketplace",
+    "fake career",
+    "false endorsement",
+    "repeated service cards"
   ],
   "comparison": {
     "projects": [
-      "supplied Halfmile concept",
-      "supplied Foreshore concept"
+      "Previous courier prototype"
     ],
-    "note": "Unlike the original multi-pin Halfmile and Foreshore's dashboard-style panels, this version uses normal document flow and a single route panel. No full rendered comparative review yet."
+    "note": "Changed functional skeleton to personal editorial portfolio and visual studies."
   },
   "typography": {
     "spec": "TYPE_SPEC.md",
-    "contentSource": "Supplied Halfmile HTML; editorial wording in index.html",
+    "contentSource": "Editorial draft in index.html",
     "specimens": [
       {
         "id": "A",
         "path": "type-specimens.html",
-        "content": "HALFMILE. Across town. Today. Same-day bicycle delivery. A single rider takes your parcel from one door to the next — without a depot in between. 48:00 · Sample delivery · Try a delivery"
+        "content": "HALFMILE. The streets between. People in motion. The geometry of a city. Ordinary moments that disappear when nobody stops to look. Explore selected studies."
       },
       {
         "id": "B",
         "path": "type-specimens.html",
-        "content": "HALFMILE. Across town. Today. Same-day bicycle delivery. A single rider takes your parcel from one door to the next — without a depot in between. 48:00 · Sample delivery · Try a delivery"
+        "content": "HALFMILE. The streets between. People in motion. The geometry of a city. Ordinary moments that disappear when nobody stops to look. Explore selected studies."
       },
       {
         "id": "C",
         "path": "type-specimens.html",
-        "content": "HALFMILE. Across town. Today. Same-day bicycle delivery. A single rider takes your parcel from one door to the next — without a depot in between. 48:00 · Sample delivery · Try a delivery"
+        "content": "HALFMILE. The streets between. People in motion. The geometry of a city. Ordinary moments that disappear when nobody stops to look. Explore selected studies."
       }
     ],
     "chosenId": "B",
-    "reason": "Poster voice with a readable body and limited operational labels.",
-    "fontRights": "Anton and Archivo SIL OFL 1.1 verified against google/fonts OFL files; CSS hosted via Google Fonts, no font binaries included.",
-    "fallback": "Arial Narrow / Impact / sans-serif for display; Arial for body; system monospace."
+    "reason": "Voice-led condensed poster style consistent with previous Halfmile.",
+    "fontRights": "Anton and Archivo SIL OFL 1.1; Google Fonts CSS",
+    "fallback": "Impact / Arial Narrow / Arial"
   },
   "voice": {
     "spec": "TONE_OF_VOICE.md",
     "language": "English",
-    "tone": "professional-conversational",
-    "audience": "Prospective design clients and fictional courier users",
-    "pronouns": "You / neutral third person; no invented quotes",
-    "rationale": "Plain operational English with concise street-poster headlines; fictional concept disclosure stays visible.",
-    "source": "supplied halfmile-landing.html and user brief",
+    "tone": "editorial-intellectual",
+    "audience": "Prospective design clients",
+    "pronouns": "Neutral third person; no invented personal quotes",
+    "rationale": "Short observational copy and honest demonstration labels",
+    "source": "User correction and stock image sources",
     "evidenceIds": [
       "F1",
-      "F2",
-      "F3",
-      "F4"
+      "F3"
     ],
     "preferred": [
-      "rider",
-      "parcel",
-      "handoff",
-      "sample"
+      "street",
+      "observation",
+      "study"
     ],
     "avoid": [
-      "real customer claims",
-      "guaranteed delivery",
-      "live GPS",
-      "revolutionary"
+      "customer testimonial",
+      "real credentials",
+      "booking"
     ],
     "samples": [
       {
         "role": "opening",
-        "text": "Across town. Today."
+        "text": "The streets between."
       },
       {
         "role": "evidence",
-        "text": "Follow a sample 48-minute delivery through four milestones."
+        "text": "Three visual studies using credited stock photographs to demonstrate how a personal body of work can be presented online."
       },
       {
         "role": "action",
-        "text": "Generate sample slip"
+        "text": "Explore selected studies"
       }
     ],
     "approval": "editorial-draft"
   },
   "mobile": {
     "spec": "MOBILE_VISUAL_QA.md",
-    "readingOrder": "Disclosure, nav, hero copy, illustration, service principles, promise, route, milestones, rates, form, FAQ, footer",
-    "illustrationPolicy": "Original vector art scales as a complete image; no overlapping text overlays on phones.",
-    "motionFallback": "Normal-flow route panel and explicit selection buttons for compact/reduced-motion; complete route and list without scripts.",
+    "readingOrder": "Header, portrait introduction, statement, study index, three studies, about, credits",
+    "illustrationPolicy": "Responsive images, captions outside photo bounds",
+    "motionFallback": "Static anchor index with full gallery; no essential content depends on script",
     "riskAreas": [
-      "Wordmark fallback at 320px",
-      "Rate labels and prices",
-      "Route map text and controls",
-      "Long locations and form keyboard",
-      "Sticky panel height"
+      "Masthead fallback wrapping",
+      "Portrait crop",
+      "Gallery index width",
+      "Image download failure",
+      "Long credits"
     ],
     "sections": [
       "hero",
-      "promise",
-      "journey",
-      "rates",
-      "dispatch",
-      "faq"
+      "statement",
+      "work",
+      "about"
     ]
   },
   "qa": {
     "commit": "",
-    "environment": "GitHub source retrieval and static inspection; browser QA not yet executed",
+    "environment": "Source-level inspection only; browser QA pending",
     "screenshots": [],
     "mobileInspections": [],
     "checks": [],
     "reviews": [],
     "independentReview": {
       "status": "not-tested",
-      "notes": "No independent review performed."
+      "notes": "No independent review."
     }
   }
 }

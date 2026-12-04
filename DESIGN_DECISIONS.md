@@ -1,46 +1,26 @@
-# Design decisions — Halfmile
+# Portfolio revision / Lazarus Design OS
 
-Source: user brief (4 December 2026), project-supplied `halfmile-landing.html`, Lazarus Design OS `AGENTS.md`, `DESIGN.md`, typography/voice/mobile/scroll and originality protocols. Verified facts are facts about the *concept*, not about real courier operations. No reviews or business results were provided.
+User correction overrides the courier brief: personal portfolio, not marketplace. A fictional urban photography practice preserves Halfmile's graphic identity. No real CV supplied, so omit employment claims and testimonials. Photos are stock and visibly credited.
 
-**Thesis:** a dispatch poster becomes a traceable sample journey; direct movement is the service.
+## Street editorial
+Profile → Visual statement → Selected studies → About → Credits; Condensed masthead and readable captions; Portrait plus large monochrome photographs; Scroll-synced study index. Selected: balances profile and work.
 
-## A — Dispatch poster / journey
-Order: Service promise → Sample route with milestones → Rates → Interactive dispatch → FAQ
+## Contact sheet
+Work grid → Profile → Credits; Small image-led titles; Contact sheet; Filter by subject. Small images dilute visual impact.
 
-Type: Condensed street-poster display, readable sans, monospaced time. Media: Original angular bicycle/city vector; schematic route. Interaction: One scroll-linked route and explicit milestone controls. Tradeoff: Longer editorial experience, but directly demonstrates the service. Selected.
+## Photo essay
+Opening image → Sequential images → About; Long-form captions; Full-bleed sequence; Linear scroll. Profile less immediately visible.
 
-## B — Dispatch ticket first
-Order: Sample request → Fare → Status → Service details
+## CV dossier
+Profile → Skills → Experience → Work; Document typography; Portrait and exhibits; Anchors. No verified CV supplied.
 
-Type: Compact form labels, prominent values, plain reading prose. Media: Ticket and stamps; no hero scene. Interaction: Complete the sample form first. Tradeoff: Utility is clear but reduces visual first impression. Rejected in favor of A.
+## Exhibition wall
+Image gallery → Artist statement → Credits; Quiet labels and oversized art; Large individual prints; Horizontal viewing. Potential mobile friction.
 
-## C — Street atlas
-Order: Route overview → Stops → Service bands → Dispatch
+## Journal
+Profile → Entries → Archive; Editorial paragraphs; Photos with article entries; Read entries. No authentic journal entries supplied.
 
-Type: Map hierarchy and map labels, restrained headings. Media: Large static street diagram. Interaction: Select individual route stops. Tradeoff: May resemble a real geolocation product despite fictional data. Rejected in favor of A.
+## Single-sheet portfolio
+Portrait → Work thumbnails → About; Compact hierarchy; Small photos; Static reading. Less room to demonstrate meaningful interactions.
 
-## D — Courier field journal
-Order: Pickup vignette → Crossing vignette → Handoff vignette → Service details
-
-Type: Narrative paragraphs with modest typographic chapters. Media: Sequential original illustrations. Interaction: Linear reading only. Tradeoff: Story feels personal but hides pricing and booking too long. Rejected in favor of A.
-
-## E — Rate board
-Order: Distance options → Comparison → Sample request → Process
-
-Type: Aligned prices, dense comparison rows, plain language. Media: Typographic tables, no atmospheric art. Interaction: Fare band comparison. Tradeoff: Practical but visually less useful for a studio showcase. Rejected in favor of A.
-
-## F — Four-frame comic
-Order: Request frame → Pickup frame → Ride frame → Handoff frame → Rates
-
-Type: Caption-first speechless comic panels with short headings. Media: Four independent illustrations. Interaction: Sequential static panels. Tradeoff: Higher illustration workload and risk of small text on phones. Rejected in favor of A.
-
-## G — Service dossier
-Order: Concept disclosure → Service scope → Workflow → FAQ → Sample booking
-
-Type: Document-like headings and longer measures. Media: Small diagrams and clean document margins. Interaction: Anchor navigation, native details. Tradeoff: Credible but may read like an administrative document rather than a brand. Rejected in favor of A.
-
-## Chosen system
-One dominant mechanism: SVG journey trace (documented fictional timeline). No supporting scroll effects, no forced pin lengths, no GSAP, no WebGL. Original vector illustrations are not testimonial evidence. Preserve the supplied red/cream/ink identity while replacing its multi-stage pinned layout. No fabricated client testimony. Prototype source is the user-supplied HTML, not a license to copy unrelated source projects.
-
-## Delivery limits
-Design decisions and type specimens are recorded; the full Design OS design/release validators, screenshot inspection and independent review have not been run. This is a committed implementation, not a certified release.
+Selected: A. One supporting mechanism, scroll-synced chapter index; normal-flow gallery, native anchors. No visual release claim until browser evidence is reviewed.
