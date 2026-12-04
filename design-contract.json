@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "HALFMILE",
+    "audience": "Prospective Lazarus clients exploring a fictional courier website",
+    "primaryTask": "Understand the example service and experience the quality of an interactive website",
+    "thesis": "A dispatch poster becomes a traceable sample courier journey because direct movement is the service being demonstrated."
+  },
+  "facts": [
+    {
+      "id": "F1",
+      "claim": "Halfmile is a fictional same-day bicycle courier concept, intended as a showcase for prospective Lazarus customers.",
+      "source": "User brief, 4 Dec 2026; supplied halfmile-landing.html, title and demo disclosure",
+      "status": "verified"
+    },
+    {
+      "id": "F2",
+      "claim": "The supplied concept describes direct door-to-door courier delivery, not a depot network.",
+      "source": "halfmile-landing.html, hero, how-it-works and FAQ",
+      "status": "verified"
+    },
+    {
+      "id": "F3",
+      "claim": "The supplied concept contains a fictional 48-minute run with sample stages and sample USD prices $12 / $22 / quote.",
+      "source": "halfmile-landing.html, MINUTE_MARKS and rates",
+      "status": "verified"
+    },
+    {
+      "id": "F4",
+      "claim": "No real customer reviews, operational tracking, business registration or live dispatch service were supplied.",
+      "source": "User brief and supplied HTML; explicit simulated-run and no-backend language",
+      "status": "verified"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "A",
+      "name": "Dispatch poster / journey",
+      "contentOrder": [
+        "Service promise",
+        "Sample route with milestones",
+        "Rates",
+        "Interactive dispatch",
+        "FAQ"
+      ],
+      "readingGrammar": "Condensed street-poster display, readable sans, monospaced time",
+      "media": "Original angular bicycle/city vector; schematic route",
+      "interaction": "One scroll-linked route and explicit milestone controls",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "tradeoff": "Longer editorial experience, but directly demonstrates the service"
+    },
+    {
+      "id": "B",
+      "name": "Dispatch ticket first",
+      "contentOrder": [
+        "Sample request",
+        "Fare",
+        "Status",
+        "Service details"
+      ],
+      "readingGrammar": "Compact form labels, prominent values, plain reading prose",
+      "media": "Ticket and stamps; no hero scene",
+      "interaction": "Complete the sample form first",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "tradeoff": "Utility is clear but reduces visual first impression"
+    },
+    {
+      "id": "C",
+      "name": "Street atlas",
+      "contentOrder": [
+        "Route overview",
+        "Stops",
+        "Service bands",
+        "Dispatch"
+      ],
+      "readingGrammar": "Map hierarchy and map labels, restrained headings",
+      "media": "Large static street diagram",
+      "interaction": "Select individual route stops",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "tradeoff": "May resemble a real geolocation product despite fictional data"
+    },
+    {
+      "id": "D",
+      "name": "Courier field journal",
+      "contentOrder": [
+        "Pickup vignette",
+        "Crossing vignette",
+        "Handoff vignette",
+        "Service details"
+      ],
+      "readingGrammar": "Narrative paragraphs with modest typographic chapters",
+      "media": "Sequential original illustrations",
+      "interaction": "Linear reading only",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "tradeoff": "Story feels personal but hides pricing and booking too long"
+    },
+    {
+      "id": "E",
+      "name": "Rate board",
+      "contentOrder": [
+        "Distance options",
+        "Comparison",
+        "Sample request",
+        "Process"
+      ],
+      "readingGrammar": "Aligned prices, dense comparison rows, plain language",
+      "media": "Typographic tables, no atmospheric art",
+      "interaction": "Fare band comparison",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "tradeoff": "Practical but visually less useful for a studio showcase"
+    },
+    {
+      "id": "F",
+      "name": "Four-frame comic",
+      "contentOrder": [
+        "Request frame",
+        "Pickup frame",
+        "Ride frame",
+        "Handoff frame",
+        "Rates"
+      ],
+      "readingGrammar": "Caption-first speechless comic panels with short headings",
+      "media": "Four independent illustrations",
+      "interaction": "Sequential static panels",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "tradeoff": "Higher illustration workload and risk of small text on phones"
+    },
+    {
+      "id": "G",
+      "name": "Service dossier",
+      "contentOrder": [
+        "Concept disclosure",
+        "Service scope",
+        "Workflow",
+        "FAQ",
+        "Sample booking"
+      ],
+      "readingGrammar": "Document-like headings and longer measures",
+      "media": "Small diagrams and clean document margins",
+      "interaction": "Anchor navigation, native details",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "tradeoff": "Credible but may read like an administrative document rather than a brand"
+    }
+  ],
+  "selection": {
+    "conceptId": "A",
+    "reason": "Combines the supplied courier identity and understandable process into a visually distinctive but usable showcase."
+  },
+  "signature": {
+    "description": "A red route on a schematic city grid synchronizes the example milestones, time, and scroll.",
+    "evidenceIds": [
+      "F2",
+      "F3"
+    ],
+    "benefit": "Makes direct delivery tangible and shows that interaction communicates a process.",
+    "fallback": "Complete static chronology and full route without JS; button-driven stages on mobile or reduced motion."
+  },
+  "decisions": [
+    {
+      "description": "Retain reference identity red/cream/black, but redraw the scene and change the page structure.",
+      "evidenceIds": [
+        "F1",
+        "F2"
+      ],
+      "tradeoff": "Preserves Halfmile recognition without reusing a generic client template."
+    },
+    {
+      "description": "All time, fare and service claims are labeled fictional; no testimonials.",
+      "evidenceIds": [
+        "F3",
+        "F4"
+      ],
+      "tradeoff": "The demo stays honest rather than manufacturing social proof."
+    }
+  ],
+  "avoid": [
+    "Decorative cards, false live metrics, scroll hijacking, unsupported reviews, gratuitous arrow glyphs"
+  ],
+  "comparison": {
+    "projects": [
+      "supplied Halfmile concept",
+      "supplied Foreshore concept"
+    ],
+    "note": "Unlike the original multi-pin Halfmile and Foreshore's dashboard-style panels, this version uses normal document flow and a single route panel. No full rendered comparative review yet."
+  },
+  "typography": {
+    "spec": "TYPE_SPEC.md",
+    "contentSource": "Supplied Halfmile HTML; editorial wording in index.html",
+    "specimens": [
+      {
+        "id": "A",
+        "path": "type-specimens.html",
+        "content": "HALFMILE. Across town. Today. Same-day bicycle delivery. A single rider takes your parcel from one door to the next — without a depot in between. 48:00 · Sample delivery · Try a delivery"
+      },
+      {
+        "id": "B",
+        "path": "type-specimens.html",
+        "content": "HALFMILE. Across town. Today. Same-day bicycle delivery. A single rider takes your parcel from one door to the next — without a depot in between. 48:00 · Sample delivery · Try a delivery"
+      },
+      {
+        "id": "C",
+        "path": "type-specimens.html",
+        "content": "HALFMILE. Across town. Today. Same-day bicycle delivery. A single rider takes your parcel from one door to the next — without a depot in between. 48:00 · Sample delivery · Try a delivery"
+      }
+    ],
+    "chosenId": "B",
+    "reason": "Poster voice with a readable body and limited operational labels.",
+    "fontRights": "Anton and Archivo SIL OFL 1.1 verified against google/fonts OFL files; CSS hosted via Google Fonts, no font binaries included.",
+    "fallback": "Arial Narrow / Impact / sans-serif for display; Arial for body; system monospace."
+  },
+  "voice": {
+    "spec": "TONE_OF_VOICE.md",
+    "language": "English",
+    "tone": "professional-conversational",
+    "audience": "Prospective design clients and fictional courier users",
+    "pronouns": "You / neutral third person; no invented quotes",
+    "rationale": "Plain operational English with concise street-poster headlines; fictional concept disclosure stays visible.",
+    "source": "supplied halfmile-landing.html and user brief",
+    "evidenceIds": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "preferred": [
+      "rider",
+      "parcel",
+      "handoff",
+      "sample"
+    ],
+    "avoid": [
+      "real customer claims",
+      "guaranteed delivery",
+      "live GPS",
+      "revolutionary"
+    ],
+    "samples": [
+      {
+        "role": "opening",
+        "text": "Across town. Today."
+      },
+      {
+        "role": "evidence",
+        "text": "Follow a sample 48-minute delivery through four milestones."
+      },
+      {
+        "role": "action",
+        "text": "Generate sample slip"
+      }
+    ],
+    "approval": "editorial-draft"
+  },
+  "mobile": {
+    "spec": "MOBILE_VISUAL_QA.md",
+    "readingOrder": "Disclosure, nav, hero copy, illustration, service principles, promise, route, milestones, rates, form, FAQ, footer",
+    "illustrationPolicy": "Original vector art scales as a complete image; no overlapping text overlays on phones.",
+    "motionFallback": "Normal-flow route panel and explicit selection buttons for compact/reduced-motion; complete route and list without scripts.",
+    "riskAreas": [
+      "Wordmark fallback at 320px",
+      "Rate labels and prices",
+      "Route map text and controls",
+      "Long locations and form keyboard",
+      "Sticky panel height"
+    ],
+    "sections": [
+      "hero",
+      "promise",
+      "journey",
+      "rates",
+      "dispatch",
+      "faq"
+    ]
+  },
+  "qa": {
+    "commit": "",
+    "environment": "GitHub source retrieval and static inspection; browser QA not yet executed",
+    "screenshots": [],
+    "mobileInspections": [],
+    "checks": [],
+    "reviews": [],
+    "independentReview": {
+      "status": "not-tested",
+      "notes": "No independent review performed."
+    }
+  }
+}

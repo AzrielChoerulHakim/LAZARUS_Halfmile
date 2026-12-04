@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "HALFMILE",
+    "audience": "Prospective design clients",
+    "readerJobs": [
+      "follow-chronology",
+      "understand-process",
+      "map-journey"
+    ],
+    "constraints": "Fictional, explicitly sample times and schematic map; no real GPS. No scroll hijacking.",
+    "baseline": "semantic-document"
+  },
+  "evidence": [
+    {
+      "id": "F3",
+      "tag": "verified-chronology",
+      "source": "User-supplied Halfmile sample chronology; verified as fictional content only"
+    }
+  ],
+  "selections": [
+    {
+      "systemId": "svg-journey-trace",
+      "role": "dominant",
+      "evidenceIds": [
+        "F3"
+      ],
+      "reason": "Direct delivery is communicated by a connected route and example timestamps.",
+      "fallback": "Complete static map/list without JS; manually selected stages for mobile/reduced motion."
+    }
+  ],
+  "rejected": [
+    {
+      "systemId": "depth-parallax-theatre",
+      "reason": "Decorative depth adds no delivery understanding."
+    },
+    {
+      "systemId": "typographic-disclosure",
+      "reason": "Would hide readable copy while scrolling."
+    }
+  ],
+  "qa": {
+    "reviewedCommit": "",
+    "environment": "No browser review performed",
+    "checks": []
+  }
+}
