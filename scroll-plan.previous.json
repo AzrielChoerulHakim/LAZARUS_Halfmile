@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "HALFMILE",
+    "audience": "Portfolio visitors",
+    "readerJobs": [
+      "explore-portfolio",
+      "scan-chapters"
+    ],
+    "constraints": "Native scrolling and visible stock attribution",
+    "baseline": "semantic-document"
+  },
+  "evidence": [
+    {
+      "id": "F3",
+      "tag": "verified-sections",
+      "source": "Three visible study articles and native anchors"
+    }
+  ],
+  "selections": [
+    {
+      "systemId": "chapter-index-sync",
+      "role": "supporting",
+      "evidenceIds": [
+        "F3"
+      ],
+      "reason": "Orient within three photo studies",
+      "fallback": "Native links and static gallery"
+    }
+  ],
+  "rejected": [
+    {
+      "systemId": "svg-journey-trace",
+      "reason": "Courier journey no longer relevant"
+    }
+  ],
+  "qa": {
+    "reviewedCommit": "",
+    "environment": "Pending browser evidence",
+    "checks": []
+  }
+}

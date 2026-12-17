@@ -1,42 +1,58 @@
 {
   "schemaVersion": 1,
   "project": {
-    "name": "HALFMILE",
-    "audience": "Portfolio visitors",
+    "name": "Halfmile demo",
+    "audience": "Visitors exploring a fictional creative portfolio demonstration",
     "readerJobs": [
-      "explore-portfolio",
       "scan-chapters"
     ],
-    "constraints": "Native scrolling and visible stock attribution",
+    "constraints": "Preserve original interaction, native semantic document flow and transparent source credits.",
     "baseline": "semantic-document"
   },
   "evidence": [
     {
-      "id": "F3",
-      "tag": "verified-sections",
-      "source": "Three visible study articles and native anchors"
+      "id": "source-current",
+      "claim": "Three linked photo studies in index.html",
+      "source": "index.html, existing implementation at pinned baseline",
+      "status": "verified",
+      "tags": [
+        "verified-sections"
+      ]
     }
   ],
   "selections": [
     {
       "systemId": "chapter-index-sync",
-      "role": "supporting",
       "evidenceIds": [
-        "F3"
+        "source-current"
       ],
-      "reason": "Orient within three photo studies",
-      "fallback": "Native links and static gallery"
+      "why": "Native study index identifies the current photographic essay.",
+      "readerBenefit": "The index preserves orientation when moving forward or backwards through the series.",
+      "implementation": "Existing scroll/resize requestAnimationFrame updates aria-current for study links.",
+      "stateSource": "Current study index derives from section bounding boxes.",
+      "sourceBasis": "authorized-implementation-inspected",
+      "sourceDescription": "Existing demo index.html source, CSS and JavaScript inspected; no newly borrowed code.",
+      "rejectionConsidered": "No forced horizontal gallery; photo studies remain in native document flow.",
+      "nonTransferable": [
+        "Original third-party brand and typography",
+        "Original third-party artwork and exact spatial composition"
+      ],
+      "fallback": {
+        "noJs": "Native links target study sections without script.",
+        "reducedMotion": "Current section link state remains usable; no forced animated scroll.",
+        "mobile": "Compact horizontal index uses the same native links."
+      }
     }
   ],
   "rejected": [
     {
-      "systemId": "svg-journey-trace",
-      "reason": "Courier journey no longer relevant"
+      "systemId": "horizontal-editorial-gallery",
+      "reason": "No forced horizontal gallery; photo studies remain in native document flow."
     }
   ],
   "qa": {
     "reviewedCommit": "",
-    "environment": "Pending browser evidence",
+    "environment": "Pending current visual QA; historical evidence not asserted",
     "checks": []
   }
 }

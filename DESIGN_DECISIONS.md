@@ -24,3 +24,16 @@ Profile → Entries → Archive; Editorial paragraphs; Photos with article entri
 Portrait → Work thumbnails → About; Compact hierarchy; Small photos; Static reading. Less room to demonstrate meaningful interactions.
 
 Selected: A. One supporting mechanism, scroll-synced chapter index; normal-flow gallery, native anchors. No visual release claim until browser evidence is reviewed.
+
+
+## Visual polish — 2026-12-17
+Make the urban image lead the editorial opening; strengthen press-like rhythm and responsive photo index.
+Retain the established palette, font families, source attribution, content and all existing interaction logic. This is a scoped composition revision, not a catalogue identity change.
+
+### Source delivery — 2026-12-17
+Owner explicitly requested direct main source commit on 2026-12-17 after being informed of incomplete predeployment QA; not a release-ready certification. Automatic deployment may follow.
+
+- Scoped core geometry and interaction passed at 320, 390, 1440 and 844x390; mobile reverse, text resize, spacing and reduced-motion checks passed.
+- Formal predeployment gate incomplete; no independent visual verification or full release sign-off.
+- User explicitly instructed direct main source commit despite disclosed gaps.
+- Rollback baseline: `1570ff7cb77b96a45c5c6bfc3464879b338a6b1b`. Revert the polish commit rather than force-push.
